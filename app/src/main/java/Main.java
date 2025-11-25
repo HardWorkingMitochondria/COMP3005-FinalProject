@@ -643,7 +643,6 @@ public class Main {
             choice = validInteger();
             if (choice == 1) {
 
-                //TODO: CREATE OPTION FOR MEMBER TO CREATE TO ACCOUNT
                 int memberChoice = -1;
                 while(memberChoice != 0) {
                     System.out.println("LOGIN AS:\n" +
